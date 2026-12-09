@@ -1,5 +1,5 @@
-# Minecraft Version(s): 26.3
+# Minecraft Version(s): 26.4
 ## Changes:
+- Updated to Minecraft 26.4
 
 ## Fixes:
-- Dying on NeoForge servers no longer breaks: items were not kept or dropped correctly and no grave was created. Opening graves works again too
